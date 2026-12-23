@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b2f3d"/>
+      <stop offset="100%" stop-color="#414658"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="25%" cy="70%" r="55%">
+      <stop offset="0%" stop-color="#eda65d" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#eda65d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <g stroke="#eda65d" stroke-opacity="0.4" stroke-width="1.5" fill="none">
+    <path d="M 780 120 L 1080 120 L 1080 420 L 780 420 Z"/>
+    <path d="M 830 170 L 1030 170 L 1030 370 L 830 370 Z" stroke-opacity="0.25"/>
+    <path d="M 780 120 L 1080 420 M 1080 120 L 780 420" stroke-opacity="0.2"/>
+  </g>
+  <g fill="#eda65d">
+    <rect x="768" y="108" width="24" height="24" fill-opacity="0.9"/>
+    <rect x="1068" y="108" width="24" height="24" fill-opacity="0.5"/>
+    <rect x="768" y="408" width="24" height="24" fill-opacity="0.5"/>
+    <rect x="1068" y="408" width="24" height="24" fill-opacity="0.9"/>
+  </g>
+  <text x="120" y="210" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="66" font-weight="700" fill="#ffffff" letter-spacing="2">DaybreakSec</text>
+  <rect x="120" y="240" width="96" height="4" rx="2" fill="#eda65d"/>
+  <text x="120" y="300" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="26" fill="#c8ccd8" letter-spacing="6">NOTES &amp; SECURITY</text>
+</svg>
